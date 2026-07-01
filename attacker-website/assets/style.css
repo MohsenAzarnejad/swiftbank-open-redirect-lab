@@ -1,0 +1,79 @@
+/* ============================================================
+   Attacker website stylesheet.
+   Two roles:
+     1. The phishing login.php CLONE deliberately copies SwiftBank's
+        look so the victim does not notice the swap.
+     2. The attacker's own pages (index / stolen) use a red theme
+        so YOU (the trainer) can always tell them apart.
+   FOR SECURITY TRAINING / EDUCATIONAL USE ONLY
+   ============================================================ */
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #eef2f7;
+    color: #1c2b3a;
+    line-height: 1.5;
+}
+a { color: #00674f; text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+/* ---- Cloned SwiftBank look (for the phishing page) ---- */
+.topbar {
+    background: #00674f; color: #fff; padding: 14px 28px;
+    display: flex; align-items: center; justify-content: space-between;
+    box-shadow: 0 2px 6px rgba(0,0,0,.15);
+}
+.topbar .brand { font-size: 22px; font-weight: 700; letter-spacing: .5px;
+    display: flex; align-items: center; gap: 10px; }
+.topbar .brand span { font-size: 26px; }
+.topbar nav a { color: #d8f3ec; margin-left: 22px; font-size: 14px; }
+
+.wrap { max-width: 960px; margin: 0 auto; padding: 30px 20px; }
+.center { max-width: 420px; }
+
+.card { background: #fff; border-radius: 10px; padding: 30px;
+    box-shadow: 0 4px 18px rgba(0,0,0,.06); margin-bottom: 24px; }
+.card h1 { font-size: 24px; margin-bottom: 6px; }
+.card p { margin-bottom: 12px; color: #44556b; }
+
+label { display: block; font-size: 13px; font-weight: 600; margin: 14px 0 6px; }
+input[type=text], input[type=password] {
+    width: 100%; padding: 12px 14px; border: 1px solid #c7d2de;
+    border-radius: 8px; font-size: 15px;
+}
+input:focus { outline: 2px solid #00997a; border-color: #00997a; }
+
+.btn { display: inline-block; background: #00674f; color: #fff; border: none;
+    padding: 12px 22px; border-radius: 8px; font-size: 15px; font-weight: 600;
+    cursor: pointer; margin-top: 20px; width: 100%; }
+.btn:hover { background: #00553f; }
+
+.muted { color: #7c8a9a; font-size: 13px; }
+.alert { background: #fff8e1; color: #7a5c00; border: 1px solid #ffe39a;
+    padding: 12px 14px; border-radius: 8px; font-size: 14px; margin-bottom: 10px; }
+
+/* ---- Attacker's OWN control pages (clearly evil/red) ---- */
+.evil { background: #2b0d0d; color: #ffd9d6; min-height: 100vh; }
+.evil .wrap { max-width: 900px; }
+.evil h1 { color: #ff6b5e; font-size: 28px; margin-bottom: 14px; }
+.evil h2 { color: #ff8a7d; font-size: 18px; margin: 22px 0 10px; }
+.evil p  { color: #ffd9d6; margin-bottom: 12px; }
+.evil code, .evil pre {
+    background: #1a0707; color: #ffb3aa; padding: 2px 6px;
+    border-radius: 5px; font-family: Consolas, monospace; font-size: 14px;
+}
+.evil pre { padding: 16px; overflow-x: auto; border: 1px solid #5a1c1c; }
+.evil .panel { background: #3a1212; border: 1px solid #5a1c1c;
+    border-radius: 10px; padding: 24px; margin-bottom: 20px; }
+.evil table { width: 100%; border-collapse: collapse; margin-top: 8px; }
+.evil th, .evil td { text-align: left; padding: 10px 8px;
+    border-bottom: 1px solid #5a1c1c; font-size: 14px; color: #ffd9d6; }
+.evil th { color: #ff8a7d; }
+.evil a { color: #ff8a7d; }
+.evil .input-link { width: 100%; padding: 10px; border-radius: 6px;
+    border: 1px solid #5a1c1c; background: #1a0707; color: #ffb3aa;
+    font-family: Consolas, monospace; font-size: 13px; }
+.evil .btn { background: #c0392b; }
+.evil .btn:hover { background: #a93226; }
+.skull { font-size: 30px; }

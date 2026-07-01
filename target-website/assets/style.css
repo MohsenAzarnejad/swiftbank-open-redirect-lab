@@ -1,0 +1,125 @@
+/* ============================================================
+   SwiftBank - Target (Vulnerable) Website stylesheet
+   FOR SECURITY TRAINING / EDUCATIONAL USE ONLY
+   ============================================================ */
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #eef2f7;
+    color: #1c2b3a;
+    line-height: 1.5;
+}
+
+a { color: #00674f; text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+/* ---- Top bar ---- */
+.topbar {
+    background: #00674f;
+    color: #fff;
+    padding: 14px 28px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 2px 6px rgba(0,0,0,.15);
+}
+.topbar .brand {
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: .5px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.topbar .brand span { font-size: 26px; }
+.topbar nav a { color: #d8f3ec; margin-left: 22px; font-size: 14px; }
+
+/* ---- Layout ---- */
+.wrap { max-width: 960px; margin: 0 auto; padding: 30px 20px; }
+.center { max-width: 420px; }
+
+/* ---- Cards ---- */
+.card {
+    background: #fff;
+    border-radius: 10px;
+    padding: 30px;
+    box-shadow: 0 4px 18px rgba(0,0,0,.06);
+    margin-bottom: 24px;
+}
+.card h1 { font-size: 24px; margin-bottom: 6px; }
+.card h2 { font-size: 18px; margin-bottom: 14px; color: #00674f; }
+.card p { margin-bottom: 12px; color: #44556b; }
+
+/* ---- Hero ---- */
+.hero {
+    background: linear-gradient(135deg, #00674f, #00997a);
+    color: #fff;
+    border-radius: 12px;
+    padding: 48px 36px;
+    margin-bottom: 28px;
+}
+.hero h1 { font-size: 30px; margin-bottom: 12px; }
+.hero p { color: #e3fff7; font-size: 16px; max-width: 560px; }
+
+/* ---- Forms ---- */
+label { display: block; font-size: 13px; font-weight: 600; margin: 14px 0 6px; }
+input[type=text], input[type=password] {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #c7d2de;
+    border-radius: 8px;
+    font-size: 15px;
+}
+input:focus { outline: 2px solid #00997a; border-color: #00997a; }
+
+.btn {
+    display: inline-block;
+    background: #00674f;
+    color: #fff;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 20px;
+    width: 100%;
+}
+.btn:hover { background: #00553f; }
+
+/* ---- Alerts ---- */
+.alert {
+    background: #fdecea;
+    color: #b3261e;
+    border: 1px solid #f5c6c2;
+    padding: 12px 14px;
+    border-radius: 8px;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+.note {
+    background: #fff8e1;
+    color: #7a5c00;
+    border: 1px solid #ffe39a;
+    padding: 12px 14px;
+    border-radius: 8px;
+    font-size: 13px;
+    margin-top: 16px;
+}
+
+/* ---- Account widgets ---- */
+.balance {
+    font-size: 34px;
+    font-weight: 700;
+    color: #00674f;
+    margin: 6px 0 2px;
+}
+.muted { color: #7c8a9a; font-size: 13px; }
+
+table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+th, td { text-align: left; padding: 10px 8px; border-bottom: 1px solid #eef2f7; font-size: 14px; }
+th { color: #7c8a9a; font-weight: 600; }
+
+footer { text-align: center; color: #9aa7b5; font-size: 12px; padding: 30px 0; }

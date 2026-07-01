@@ -19,3 +19,13 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+---
+
+DISCLAIMER — EDUCATIONAL USE ONLY
+
+This project is intentionally vulnerable and includes offensive tooling
+(a credential-phishing site) for the sole purpose of authorized security
+training and education. Do NOT deploy it on the public internet or any network
+you do not fully control. Use it only against systems you own or have explicit
+written permission to test. The author accepts no liability for misuse.

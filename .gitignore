@@ -1,0 +1,7 @@
+# Captured credentials produced at runtime - never commit these
+attacker-website/loot.txt
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.swp
